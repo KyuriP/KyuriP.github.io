@@ -1476,6 +1476,54 @@ travel_photos:
     alt: Cairo, Egypt photo 30
   - img: assets/img/travel/egypt/egypt-31.jpg
     alt: Cairo, Egypt photo 31
+- place: Cambridge, UK
+  tag: cambridge
+  lat: 52.2053
+  lng: 0.1218
+  img: assets/img/travel/cambridge/cambridge-17.jpg
+  gallery:
+  - img: assets/img/travel/cambridge/cambridge-01.jpg
+    alt: Cambridge, UK photo 1
+  - img: assets/img/travel/cambridge/cambridge-02.jpg
+    alt: Cambridge, UK photo 2
+  - img: assets/img/travel/cambridge/cambridge-03.jpg
+    alt: Cambridge, UK photo 3
+  - img: assets/img/travel/cambridge/cambridge-04.jpg
+    alt: Cambridge, UK photo 4
+  - img: assets/img/travel/cambridge/cambridge-05.jpg
+    alt: Cambridge, UK photo 5
+  - img: assets/img/travel/cambridge/cambridge-06.jpg
+    alt: Cambridge, UK photo 6
+  - img: assets/img/travel/cambridge/cambridge-07.jpg
+    alt: Cambridge, UK photo 7
+  - img: assets/img/travel/cambridge/cambridge-08.jpg
+    alt: Cambridge, UK photo 8
+  - img: assets/img/travel/cambridge/cambridge-09.jpg
+    alt: Cambridge, UK photo 9
+  - img: assets/img/travel/cambridge/cambridge-10.jpg
+    alt: Cambridge, UK photo 10
+  - img: assets/img/travel/cambridge/cambridge-11.jpg
+    alt: Cambridge, UK photo 11
+  - img: assets/img/travel/cambridge/cambridge-12.jpg
+    alt: Cambridge, UK photo 12
+  - img: assets/img/travel/cambridge/cambridge-13.jpg
+    alt: Cambridge, UK photo 13
+  - img: assets/img/travel/cambridge/cambridge-14.jpg
+    alt: Cambridge, UK photo 14
+  - img: assets/img/travel/cambridge/cambridge-15.jpg
+    alt: Cambridge, UK photo 15
+  - img: assets/img/travel/cambridge/cambridge-16.jpg
+    alt: Cambridge, UK photo 16
+  - img: assets/img/travel/cambridge/cambridge-17.jpg
+    alt: Cambridge, UK photo 17
+  - img: assets/img/travel/cambridge/cambridge-18.jpg
+    alt: Cambridge, UK photo 18
+  - img: assets/img/travel/cambridge/cambridge-19.jpg
+    alt: Cambridge, UK photo 19
+  - img: assets/img/travel/cambridge/cambridge-20.jpg
+    alt: Cambridge, UK photo 20
+  - img: assets/img/travel/cambridge/cambridge-21.jpg
+    alt: Cambridge, UK photo 21
 - place: Cancun, Mexico
   tag: cancun
   lat: 21.1619
@@ -8550,6 +8598,46 @@ travel_photos:
     alt: Vienna, Austria photo 19
   - img: assets/img/travel/vienna/vienna-20.jpg
     alt: Vienna, Austria photo 20
+  - img: assets/img/travel/vienna/vienna-21.jpg
+    alt: Vienna, Austria photo 21
+  - img: assets/img/travel/vienna/vienna-22.jpg
+    alt: Vienna, Austria photo 22
+  - img: assets/img/travel/vienna/vienna-23.jpg
+    alt: Vienna, Austria photo 23
+  - img: assets/img/travel/vienna/vienna-24.jpg
+    alt: Vienna, Austria photo 24
+  - img: assets/img/travel/vienna/vienna-25.jpg
+    alt: Vienna, Austria photo 25
+  - img: assets/img/travel/vienna/vienna-26.jpg
+    alt: Vienna, Austria photo 26
+  - img: assets/img/travel/vienna/vienna-27.jpg
+    alt: Vienna, Austria photo 27
+  - img: assets/img/travel/vienna/vienna-28.jpg
+    alt: Vienna, Austria photo 28
+  - img: assets/img/travel/vienna/vienna-29.jpg
+    alt: Vienna, Austria photo 29
+  - img: assets/img/travel/vienna/vienna-30.jpg
+    alt: Vienna, Austria photo 30
+  - img: assets/img/travel/vienna/vienna-31.jpg
+    alt: Vienna, Austria photo 31
+  - img: assets/img/travel/vienna/vienna-32.jpg
+    alt: Vienna, Austria photo 32
+  - img: assets/img/travel/vienna/vienna-33.jpg
+    alt: Vienna, Austria photo 33
+  - img: assets/img/travel/vienna/vienna-34.jpg
+    alt: Vienna, Austria photo 34
+  - img: assets/img/travel/vienna/vienna-35.jpg
+    alt: Vienna, Austria photo 35
+  - img: assets/img/travel/vienna/vienna-36.jpg
+    alt: Vienna, Austria photo 36
+  - img: assets/img/travel/vienna/vienna-37.jpg
+    alt: Vienna, Austria photo 37
+  - img: assets/img/travel/vienna/vienna-38.jpg
+    alt: Vienna, Austria photo 38
+  - img: assets/img/travel/vienna/vienna-39.jpg
+    alt: Vienna, Austria photo 39
+  - img: assets/img/travel/vienna/vienna-40.jpg
+    alt: Vienna, Austria photo 40
 - place: Volendam & Marken, Netherlands
   tag: volendammarken
   lat: 52.4989
@@ -9122,6 +9210,10 @@ globe_points:
   tag: egypt
   lat: 30.0444
   lng: 31.2357
+- place: Cambridge, UK
+  tag: cambridge
+  lat: 52.2053
+  lng: 0.1218
 - place: Cancun, Mexico
   tag: cancun
   lat: 21.1619
@@ -9634,6 +9726,15 @@ globe_points:
 # --- Off the clock ---
 # Reverse-chronological list of dated blurbs shown on the "Off the clock" tab.
 now_entries:
+  - date: Nov 2026
+    text: >
+      Finally, the CSL writing retreat of 2026 happened, with a perfect Italian cooking class
+      on the side. Productive and delicious. Amazing crew.
+    imgs:
+      - /assets/img/now/writing-retreat-1.jpg
+      - /assets/img/now/writing-retreat-2.jpg
+      - /assets/img/now/writing-retreat-3.jpg
+      - /assets/img/now/writing-retreat-4.jpg
   - date: Oct 2026
     text: >
       Finally picked up the guitar today, and honestly, my fingers just aren't listening.
@@ -9720,6 +9821,13 @@ now_entries:
         <p class="misc-now-text">{{ entry.text }}</p>
         {%- if entry.img %}
         <img src="{{ entry.img | relative_url }}" class="misc-now-img rounded z-depth-1" alt="{{ entry.date }}" loading="lazy" decoding="async" />
+        {%- endif %}
+        {%- if entry.imgs %}
+        <div class="misc-now-imgs">
+          {%- for im in entry.imgs %}
+          <img src="{{ im | relative_url }}" class="rounded z-depth-1" alt="{{ entry.date }}" loading="lazy" decoding="async" />
+          {%- endfor %}
+        </div>
         {%- endif %}
       </div>
       {%- endfor %}
@@ -9959,6 +10067,8 @@ now_entries:
   }
   .misc-now-text { font-size: 1rem; line-height: 1.7; margin: 0; color: var(--global-text-color); }
   .misc-now-img { display: block; width: 100%; max-width: 200px; height: auto; margin-top: 0.9rem; }
+  .misc-now-imgs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+  .misc-now-imgs img { height: 150px; width: auto; max-width: 100%; object-fit: cover; }
 </style>
 
 <script src="https://unpkg.com/globe.gl"></script>

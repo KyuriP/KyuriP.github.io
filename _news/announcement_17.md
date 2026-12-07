@@ -6,5 +6,5 @@ inline: true
 published: true
 ---
 
-From late November to mid-December 2026, I will be visiting <a href="https://csh.ac.at/mirta-galesic/">Mirta Galesic</a>'s group at the Complexity Science Hub (<a href="https://csh.ac.at/">CSH</a>) in Vienna.
+From late November to mid-December 2026, I will be <a href="https://csh.ac.at/kyuri-park/">visiting</a> <a href="https://csh.ac.at/mirta-galesic/">Mirta Galesic</a>'s group at the Complexity Science Hub (<a href="https://csh.ac.at/">CSH</a>) in Vienna.
 <!-- :us: -->
