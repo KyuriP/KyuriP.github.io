@@ -10067,7 +10067,7 @@ now_entries:
   }
   .misc-now-text { font-size: 1rem; line-height: 1.7; margin: 0; color: var(--global-text-color); }
   .misc-now-img { display: block; width: 100%; max-width: 200px; height: auto; margin-top: 0.9rem; }
-  .misc-now-imgs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; max-width: 640px; margin-top: 0.9rem; }
+  .misc-now-imgs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; max-width: 480px; margin-top: 0.9rem; }
   .misc-now-imgs img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
 </style>
 

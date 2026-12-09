@@ -6,5 +6,5 @@ inline: true
 published: true
 ---
 
-In the first week of February 2027, I will be visiting <a href="https://mucha.host.dartmouth.edu/">Peter Mucha</a>'s group at Dartmouth College.
+In early February 2027, I will be at Dartmouth College visiting <a href="https://mucha.host.dartmouth.edu/">Peter Mucha</a>. If you are around and want to chat, shoot me an <a href="mailto:kyurigracepark@gmail.com">email</a>!
 <!-- :us: -->
