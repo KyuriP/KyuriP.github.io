@@ -9726,6 +9726,18 @@ globe_points:
 # --- Off the clock ---
 # Reverse-chronological list of dated blurbs shown on the "Off the clock" tab.
 now_entries:
+  - date: Dec 2026
+    text: >
+      It’s been eight years since this photo was taken. I still wish I could reach into it
+      and sit beside you again. I get attached so deeply, so quickly. Is that a bad thing?
+      I don’t know. Maybe I got used to the way you loved me. You stayed close right up
+      until you couldn’t anymore. You showed me what true love feels like and taught me
+      how to be there for the ones I love. So much of who I am now comes from having had
+      you by my side. I think about you a little more this time of year. I love you always.
+      I miss you always.
+    imgs:
+      - /assets/img/now/dog-1.jpg
+      - /assets/img/now/dog-2.jpg
   - date: Nov 2026
     text: >
       Finally, the CSL writing retreat of 2026 happened, with a perfect Italian cooking class
