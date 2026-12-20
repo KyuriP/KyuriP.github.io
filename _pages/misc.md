@@ -29,11 +29,7 @@ elsewhere_intro:
     with the iCloud "storage full" warning, my phone is constantly cluttered, but I still
     snap a photo of pretty much every moment and love looking back at them later. I barely
     exist on social media, so most of these have only ever lived on my phone, until now.
-  - >
-    These days I try to fly less, largely out of concern for its environmental impact.
-    Climate change feels undeniably tangible now, and it's something I think about a lot
-    these days. It's heartbreaking to see how much some places have changed, they don't
-    feel the same. Below are some of those moments I hoarded along the way.
+    Below are some of those moments I hoarded along the way.
 
 # Add real photos by dropping the file in assets/img/travel/ and adding
 # `img: assets/img/travel/filename.jpg` to the entry below.
