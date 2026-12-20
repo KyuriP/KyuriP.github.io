@@ -11,6 +11,10 @@ layout: default
           <p class="desc">{{ page.subtitle }}</p>
         </header>
 
+        {% if page.flash and page.flash.show -%}
+          {%- include flash_news.html %}
+        {%- endif %}
+
         <article>
           <div class="profile-bio-flex">
           {% if page.profile -%}

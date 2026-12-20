@@ -17,6 +17,16 @@ profile:
 # :netherlands: 
   
 
+flash:  # flash-news banner at the top of the home page (set show: false to hide)
+  show: true
+  until: 2027-05-28  # hides itself automatically after this date
+  label: Flash news
+  meta: Friday 28 May 2027 &middot; 16:00 &middot; Agnietenkapel, Oudezijds Voorburgwal 229&ndash;231, Amsterdam
+  text: I'll be defending my doctoral thesis at the University of Amsterdam. The defence is public, so feel free to join, and stay for the borrel afterwards :)
+  image: defence_invite.jpg
+  image_alt: Invitation to Kyuri Park's public PhD defence, Friday 28 May 2027, 16:00, Agnietenkapel, Amsterdam
+  link_text: See the invitation
+
 news: true  # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page

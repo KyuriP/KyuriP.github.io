@@ -1,0 +1,66 @@
+{%- comment -%}
+  Flash news banner on the home page. Turn on/off and edit text via `flash:` in _pages/about.md.
+  It hides itself automatically after `until` (YYYY-MM-DD).
+{%- endcomment -%}
+{%- assign f = page.flash -%}
+<div class="flash-news" {% if f.until %}data-until="{{ f.until }}"{% endif %}>
+  {%- if f.image %}
+  <a class="flash-news-img" href="{{ f.image | prepend: '/assets/img/' | relative_url }}" target="_blank" rel="noopener" title="Open the invitation">
+    <img src="{{ f.image | prepend: '/assets/img/' | relative_url }}" alt="{{ f.image_alt | default: 'Invitation' }}" loading="lazy">
+  </a>
+  {%- endif %}
+  <div class="flash-news-body">
+    <span class="flash-news-label"><span class="flash-news-dot"></span>{{ f.label | default: 'Flash news' }}</span>
+    {%- if f.title %}
+    <h4 class="flash-news-title">{{ f.title }}</h4>
+    {%- endif %}
+    <p class="flash-news-meta">{{ f.meta }}</p>
+    <p class="flash-news-text">{{ f.text }}</p>
+    {%- if f.image %}
+    <a class="flash-news-link" href="{{ f.image | prepend: '/assets/img/' | relative_url }}" target="_blank" rel="noopener">{{ f.link_text | default: 'See the invitation' }} &rarr;</a>
+    {%- endif %}
+  </div>
+</div>
+<script>
+  (function () {
+    var el = document.currentScript.previousElementSibling;
+    var u = el && el.getAttribute('data-until');
+    if (u && new Date() > new Date(u + 'T23:59:59')) el.style.display = 'none';
+  })();
+</script>
+<style>
+  .flash-news {
+    display: flex; gap: 1.4rem; align-items: center;
+    margin: 0 0 2.2rem; padding: 1.1rem 1.3rem;
+    border: 1px solid var(--global-divider-color);
+    border-left: 4px solid var(--global-theme-color);
+    border-radius: 6px; background: var(--global-card-bg-color);
+  }
+  .flash-news-img { flex: 0 0 110px; display: block; }
+  .flash-news-img img {
+    width: 110px; height: auto; display: block; border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15); transition: transform .2s ease;
+  }
+  .flash-news-img:hover img { transform: scale(1.04); }
+  .flash-news-body { min-width: 0; }
+  .flash-news-label {
+    display: inline-flex; align-items: center; gap: .45rem;
+    font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+  .flash-news-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--global-theme-color);
+    animation: flash-news-pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes flash-news-pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { .flash-news-dot { animation: none; } }
+  .flash-news-title { margin: .35rem 0 .15rem; font-size: 1.25rem; font-weight: 600; }
+  .flash-news-meta { margin: .35rem 0 .5rem; font-size: .92rem; color: var(--global-text-color-light); }
+  .flash-news-text { margin: 0 0 .4rem; }
+  .flash-news-link { font-size: .92rem; font-weight: 500; }
+  @media (max-width: 576px) {
+    .flash-news { flex-direction: column; align-items: flex-start; }
+    .flash-news-img { flex-basis: auto; }
+    .flash-news-img img { width: 140px; }
+  }
+</style>
