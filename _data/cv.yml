@@ -17,7 +17,7 @@
       institution: Computational Science Lab, Informatics Institute, University of Amsterdam
       year: Aug 2023 - present
       description:
-        - Expected completion June 2027.
+        - Expected completion May 2027.
         - "Supervisors: Vítor V. Vasconcelos and Mike Lees."
 
     - title: Visiting Scholar
@@ -64,21 +64,23 @@
     - "<b>Park, K.</b>, Waldorp, L. J., &amp; Ryan, O. (2024). Discovering cyclic causal models in psychological research. <i>advances.in/psychology, 2</i>(1), e72425. doi:<a href='https://doi.org/10.56296/aip00012'>10.56296/aip00012</a>."
     - "Full list with links and abstracts: see the <a href='/publications/'>Publications</a> page."
 
-- title: Preprints
+- title: Preprints &amp; Manuscripts Under Review
   type: list
   contents:
     - "Lee, S. Y., Hwang, H., Kim, T., Kim, Y., <b>Park, K.</b>, Yoo, J., Borsboom, D., &amp; Shin, K. (2025). Emergence of psychopathological computations in large language models. <i>arXiv</i>. doi:<a href='https://doi.org/10.48550/arXiv.2504.08016'>10.48550/arXiv.2504.08016</a>. Under review at <i>Nature Communications</i>."
-    - "<b>Park, K.</b>, Borsboom, D., Lees, M., Elsenburg, L., Lunansky, G., Stronks, K., … &amp; Vasconcelos, V. (2026). Rethinking group differences in psychopathology networks: A slow–fast perspective on context and symptom activation. <a href='https://osf.io/preprints/psyarxiv/u8wf5_v1'>osf.io/preprints/psyarxiv/u8wf5_v1</a>. Under review at <i>Nature Mental Health</i>."
-    - "<b>Park, K.</b>, Borsboom, D., Lees, M., Waldorp, L. J., Bollen, J., &amp; Vasconcelos, V. V. (2026). Slow context, fast symptoms: Multiscale temporal dynamics and context-induced coupling in psychological systems. <i>arXiv</i>. doi:<a href='https://doi.org/10.48550/arXiv.2609.22935'>10.48550/arXiv.2609.22935</a>. Under review at <i>PNAS Nexus</i>."
+    - "<b>Park, K.</b>, Borsboom, D., Lees, M., Elsenburg, L. K., Lunansky, G., Stronks, K., … &amp; Vasconcelos, V. V. (2026). Rethinking group differences in psychopathology networks: A slow–fast perspective on context and symptom activation. doi:<a href='https://doi.org/10.31234/osf.io/u8wf5_v1'>10.31234/osf.io/u8wf5_v1</a>. Under review at <i>Nature Mental Health</i>."
+    - "<b>Park, K.</b>, Borsboom, D., Lees, M., Waldorp, L. J., Bollen, J., &amp; Vasconcelos, V. V. (2026). When context looks like coupling in symptom networks: Modeling multiscale temporal dynamics in psychological systems. <i>arXiv</i>. doi:<a href='https://doi.org/10.48550/arXiv.2609.22935'>10.48550/arXiv.2609.22935</a>. Accepted at <i>PNAS Nexus</i>."
+    - "<b>Park, K.</b>, &amp; Munakata, Y. (2026). Individual differences in executive-function engagement can emerge without differences in neurodevelopmental capacity: A developing expected value of control model. Under review at special issue \"Culture, context, and brain development,\" <i>Developmental Science</i>."
+    - "Hourican, C., <b>Park, K.</b>, &amp; Quax, R. (2026). Operationalising weaker faithfulness: Recovery, ambiguity and computational limits. <i>arXiv</i>. doi:<a href='https://doi.org/10.48550/arXiv.2610.31724'>10.48550/arXiv.2610.31724</a>."
+    - "Musfeld, P., Freyer, N., Lange, J., Schönbrodt, F. D., … <b>Park, K.</b>, … &amp; Leising, D. (2026). A consensus-based transparency checklist for theory development and evaluation in psychology. <i>PsyArXiv</i>. doi:<a href='https://doi.org/10.31234/k766y'>10.31234/k766y</a>. Submitted to <i>Nature Human Behaviour</i>."
+    - "van Valkengoed, A. M., Yoon, J., McCollum, D. L., Pachauri, S., Steg, L., … <b>Park, K.</b>, … (2026). Overcoming epistemic fault lines to including human behaviour in global change models. Submitted to <i>Nature Sustainability</i>."
 
 - title: Manuscripts in Preparation
   type: list
   contents:
-    - "<b>Park, K.</b>, &amp; Munakata, Y. (2026). Individual differences in executive-function engagement can emerge without differences in neurodevelopmental capacity: A developing expected value of control model. Abstract submitted, special issue \"Culture, context, and brain development,\" <i>Developmental Science</i>."
     - "<b>Park, K.</b>, Landgren, K., Constantino, S. M., &amp; Vasconcelos, V. V. (2026). What moves climate action? Structural uncertainty and intervention in climate attitude networks."
     - "<b>Park, K.</b>, Sugiyama, M., Mlakar, Ž., Bolderdijk, J. W., Landgren, K., Constantino, S. M., &amp; Vasconcelos, V. V. (2026). Comparative climate-attitude networks and exploratory causal discovery across Japan, Europe, and the United States."
-    - "Institutionalized category convergence in heterogeneous rate-distortion agent-based models."
-    - "Post-disaster population displacement, migration, and urban adaptation."
+    - "<b>Park, K.</b>, Olsson, H., &amp; Galesic, M. (2026). A multilevel model linking individual beliefs, perceived social circles and collective outcomes: An application to three US elections."
 
 - title: Grants, Fellowships &amp; Awards
   type: time_table
@@ -263,6 +265,11 @@
         - Belief and attitude dynamics
         - Mental health dynamics
         - Climate beliefs and behavior
+    - title: Social &amp; Collective Systems
+      items:
+        - Social learning
+        - Collective dynamics
+        - Computational social science
 
 - title: Methods, Programming &amp; Languages
   type: nested_list
